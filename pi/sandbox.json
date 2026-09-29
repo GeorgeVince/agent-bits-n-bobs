@@ -5,7 +5,9 @@
     "allowLocalBinding": true,
     "allowAllUnixSockets": true,
     "allowedDomains": [
+      "github.com",
       "*.github.com",
+      "githubusercontent.com",
       "*.githubusercontent.com",
       "*.npmjs.org",
       "registry.yarnpkg.com",
@@ -59,7 +61,8 @@
       "~/.ssh/known_hosts",
       "~/.gnupg",
       "~/Library/Caches",
-      "~/.nvm"
+      "~/.nvm",
+      "~/.hunk"
     ],
     "allowWrite": [
       ".",
