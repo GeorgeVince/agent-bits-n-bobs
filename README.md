@@ -7,7 +7,7 @@ Personal [pi](https://github.com/earendil-works/pi-mono) configuration, shipped 
 
 ```
 pi/
-├── extensions/   # exit, last-screenshot, mcp, visual-preview
+├── extensions/   # exit, last-screenshot, visual-preview
 ├── skills/       # summarize, visualise
 ├── prompts/      # getlogs, getstatus
 ├── AGENTS.md           # global instructions, symlinked into ~/.pi/agent
@@ -96,8 +96,6 @@ some-host.eu-west-1.rds.amazonaws.com:5432:postgres:some_user:PASSWORD
 
 Set `chmod 600 ~/.pgpass`. Install the AWS RDS CA bundle at `~/.postgresql/root.crt`, then run `/reload`. Query output is limited to 100 rows and the normal pi tool-output limits.
 
-## MCP extension
+## MCP
 
-`pi/extensions/mcp` bridges Model Context Protocol servers into pi tools. Copy
-`pi/extensions/mcp/mcp.example.json` to `mcp.json` (gitignored) and add your servers.
-See `pi/extensions/mcp/README.md` for details.
+Uses pi's built-in MCP support. Servers live in `~/.pi/agent/mcp.json`; see pi's `docs/mcp.md`.
