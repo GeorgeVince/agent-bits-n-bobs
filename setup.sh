@@ -32,6 +32,16 @@ mkdir -p "$PI_DIR/extensions"
 ln -sfn "$REPO_DIR/pi/extensions/pi-autoresearch.json" "$PI_DIR/extensions/pi-autoresearch.json"
 echo "Linked pi-autoresearch.json -> $PI_DIR/extensions/pi-autoresearch.json"
 
+# 5. Copy Hunk's skills so sandboxed reads stay inside Pi's allowed directory.
+if command -v hunk >/dev/null; then
+  mkdir -p "$PI_DIR/skills"
+  for skill in hunk-review hunk-extensions; do
+    rm -rf "$PI_DIR/skills/$skill"
+    cp -R "$(dirname "$(hunk skill path "$skill")")" "$PI_DIR/skills/$skill"
+    echo "Copied $skill -> $PI_DIR/skills/$skill"
+  done
+fi
+
 cat <<EOF
 
 Done. Manage everything with pi's native commands:

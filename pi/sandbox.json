@@ -61,8 +61,7 @@
       "~/.ssh/known_hosts",
       "~/.gnupg",
       "~/Library/Caches",
-      "~/.nvm",
-      "~/.hunk"
+      "~/.nvm"
     ],
     "allowWrite": [
       ".",
@@ -77,7 +76,8 @@
       "~/.pi",
       "~/.herdr/worktrees",
       "~/.gnupg",
-      "~/Library/Caches"
+      "~/Library/Caches",
+      "~/.hunk"
     ],
     "denyWrite": [
       ".env",
