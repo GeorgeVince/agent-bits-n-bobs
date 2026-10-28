@@ -8,7 +8,7 @@ Personal [pi](https://github.com/earendil-works/pi-mono) configuration, shipped 
 ```
 pi/
 ├── extensions/   # exit, last-screenshot, visual-preview
-├── skills/       # summarize, visualise
+├── skills/       # summarize, reladraw
 ├── prompts/      # getlogs, getstatus
 ├── AGENTS.md           # global instructions, symlinked into ~/.pi/agent
 ├── keybindings.json
@@ -60,7 +60,7 @@ pi remove "$PWD"        # uninstall (use the same source you installed with)
 ## Skills
 
 - `summarize`: converts URLs and documents to Markdown.
-- `visualise`: generates SVG/HTML visual fragments, wraps them as standalone local HTML files via `pi/skills/visualise/render-visual.mjs`, and opens them with the host-side `visual_preview` tool so previews still work with `pi-sandbox` enabled.
+- `reladraw`: writes and renders diagrams in the reladraw text language (vendored from [reladraw/reladraw](https://github.com/reladraw/reladraw/tree/main/.claude/skills/reladraw)).
 - `ponytail`: installed from `DietrichGebert/ponytail` via `package.json` and loaded through this package's Pi manifest.
 - `pi-autoresearch`: autonomous optimization loops; start one with `/skill:autoresearch-create`.
 - Matt Pocock's stable engineering and productivity skills: installed from `mattpocock/skills` via `package.json`. Run `/skill:setup-matt-pocock-skills` once in each repo before using its engineering workflow.

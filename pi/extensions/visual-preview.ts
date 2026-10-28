@@ -124,7 +124,7 @@ export default function (pi: ExtensionAPI) {
     promptSnippet: "Open generated visual previews from .pi/visuals in the user's browser",
     promptGuidelines: [
       "After rendering a visual to .pi/visuals/*.html, use visual_preview to show it to the user.",
-      "Do not use bash `open` or render-visual.mjs --open for visual previews when pi-sandbox is enabled.",
+      "Do not use bash `open` for visual previews when pi-sandbox is enabled.",
       "Only pass paths to generated .html files under the current project's .pi/visuals directory.",
     ],
     parameters: Type.Object({
