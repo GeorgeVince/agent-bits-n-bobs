@@ -60,7 +60,8 @@
       "~/.ssh/known_hosts",
       "~/.gnupg",
       "~/Library/Caches",
-      "~/.nvm"
+      "~/.nvm",
+      "~/Library/pnpm/store"
     ],
     "allowWrite": [
       ".",
