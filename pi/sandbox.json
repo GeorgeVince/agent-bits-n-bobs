@@ -20,6 +20,7 @@
       "*.linear.app",
       "*.notion.com",
       "*.notion.so",
+      "prod-files-secure.s3.us-west-2.amazonaws.com",
       "mcp.sentry.dev",
       "*.sentry.io",
       "*.signoz.cloud",
