@@ -12,6 +12,7 @@ pi/
 ├── prompts/      # getlogs, getstatus
 ├── AGENTS.md           # global instructions, symlinked into ~/.pi/agent
 ├── keybindings.json
+├── mcp.example.json     # example ~/.pi/agent/mcp.json (secrets via env vars)
 └── sandbox.json         # pi-sandbox policy symlinked into ~/.pi/agent
 ```
 
@@ -98,4 +99,10 @@ Set `chmod 600 ~/.pgpass`. Install the AWS RDS CA bundle at `~/.postgresql/root.
 
 ## MCP
 
-Uses pi's built-in MCP support. Servers live in `~/.pi/agent/mcp.json`; see pi's `docs/mcp.md`.
+Uses pi's built-in MCP support. Servers live in `~/.pi/agent/mcp.json`; see pi's `docs/mcp.md`. Start from `pi/mcp.example.json`:
+
+```bash
+cp pi/mcp.example.json ~/.pi/agent/mcp.json
+```
+
+Secrets come from env vars (`SIGNOZ_URL`, `SIGNOZ_API_KEY`, `LINEAR_API_KEY`, `SLACK_USER_TOKEN`). Slack is read-only: the user token has only read scopes, and send/draft/schedule/canvas tools are hidden.

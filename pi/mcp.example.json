@@ -1,0 +1,83 @@
+{
+  "mcpServers": {
+    "9fin-local": {
+      "url": "http://127.0.0.1:8003/mcp",
+      "type": "http"
+    },
+    "9fin-staging": {
+      "url": "https://mcp.staging.9fin.com/mcp"
+    },
+    "9fin": {
+      "url": "https://mcp.9fin.com/mcp"
+    },
+    "aws-docs": {
+      "command": "uvx",
+      "args": [
+        "awslabs.aws-documentation-mcp-server@latest"
+      ],
+      "env": {
+        "FASTMCP_LOG_LEVEL": "ERROR",
+        "AWS_DOCUMENTATION_PARTITION": "aws"
+      }
+    },
+    "signoz": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "-e",
+        "SIGNOZ_URL",
+        "-e",
+        "SIGNOZ_API_KEY",
+        "signoz/signoz-mcp-server:latest"
+      ],
+      "env": {
+        "SIGNOZ_URL": "${SIGNOZ_URL}",
+        "SIGNOZ_API_KEY": "${SIGNOZ_API_KEY}"
+      }
+    },
+    "linear": {
+      "url": "https://mcp.linear.app/mcp",
+      "enabled": false
+    },
+    "linear-api-key": {
+      "url": "https://mcp.linear.app/mcp",
+      "type": "http",
+      "headers": {
+        "Authorization": "Bearer ${LINEAR_API_KEY}"
+      },
+      "enabled": true
+    },
+    "notion": {
+      "url": "https://mcp.notion.com/mcp"
+    },
+    "figma-desktop": {
+      "url": "http://127.0.0.1:3845/mcp",
+      "type": "http"
+    },
+    "sentry": {
+      "url": "https://mcp.sentry.dev/mcp"
+    },
+    "slack": {
+      "url": "https://mcp.slack.com/mcp",
+      "description": "Read and search Slack messages, threads, channels and users",
+      "headers": {
+        "Authorization": "Bearer ${SLACK_USER_TOKEN}"
+      },
+      "exposure": "hidden",
+      "toolExposure": {
+        "slack_add_*": "hidden",
+        "*send*": "hidden",
+        "*draft*": "hidden",
+        "*schedule*": "hidden",
+        "*create*": "hidden",
+        "*update*": "hidden",
+        "*search*": "codemode",
+        "*read*": "codemode",
+        "*list*": "codemode",
+        "*get*": "codemode"
+      }
+    }
+  }
+}
