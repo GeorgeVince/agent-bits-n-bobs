@@ -24,6 +24,8 @@
       "*.sentry.io",
       "*.signoz.cloud",
       "*.signoz.io",
+      "oauth2.googleapis.com",
+      "bigquery.googleapis.com",
       "slack.com",
       "*.slack.com",
       "localhost",
