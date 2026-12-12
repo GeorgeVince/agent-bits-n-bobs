@@ -64,6 +64,7 @@
       "~/.ssh/known_hosts",
       "~/.gnupg",
       "~/Library/Caches",
+      "~/Library/Application Support/rex/agent",
       "~/.nvm",
       "~/Library/pnpm/store"
     ],
