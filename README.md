@@ -62,6 +62,7 @@ pi remove "$PWD"        # uninstall (use the same source you installed with)
 
 - `summarize`: converts URLs and documents to Markdown.
 - `reladraw`: writes and renders diagrams in the reladraw text language (vendored from [reladraw/reladraw](https://github.com/reladraw/reladraw/tree/main/.claude/skills/reladraw)).
+- `fastapi`: FastAPI best practices (vendored from [fastapi/fastapi@0.168.0](https://github.com/fastapi/fastapi/tree/0.168.0/fastapi/.agents/skills/fastapi)).
 - `ponytail`: installed from `DietrichGebert/ponytail` via `package.json` and loaded through this package's Pi manifest.
 - `pi-autoresearch`: autonomous optimization loops; start one with `/skill:autoresearch-create`.
 - Matt Pocock's stable engineering and productivity skills: installed from `mattpocock/skills` via `package.json`. Run `/skill:setup-matt-pocock-skills` once in each repo before using its engineering workflow.
@@ -105,4 +106,4 @@ Uses pi's built-in MCP support. Servers live in `~/.pi/agent/mcp.json`; see pi's
 cp pi/mcp.example.json ~/.pi/agent/mcp.json
 ```
 
-Secrets come from env vars (`SIGNOZ_URL`, `SIGNOZ_API_KEY`, `LINEAR_API_KEY`, `SLACK_USER_TOKEN`). Slack is read-only: the user token has only read scopes, and send/draft/schedule/canvas tools are hidden.
+Secrets come from env vars (`SIGNOZ_URL`, `SIGNOZ_API_KEY`, `LINEAR_API_KEY`, `SLACK_USER_TOKEN`, `LANGFUSE_PUBLIC_KEY`, `LANGFUSE_SECRET_KEY`; replace `<langfuse url>` with your Langfuse host). Slack is read-only: the user token has only read scopes, and send/draft/schedule/canvas tools are hidden.

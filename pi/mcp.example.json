@@ -49,6 +49,13 @@
       },
       "enabled": true
     },
+    "langfuse": {
+      "url": "<langfuse url>/api/public/mcp",
+      "type": "http",
+      "headers": {
+        "Authorization": "!printf 'Basic %s' \"$(printf '%s:%s' \"$LANGFUSE_PUBLIC_KEY\" \"$LANGFUSE_SECRET_KEY\" | base64 | tr -d '\\n')\""
+      }
+    },
     "notion": {
       "url": "https://mcp.notion.com/mcp"
     },
