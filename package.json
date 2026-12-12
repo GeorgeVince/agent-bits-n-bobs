@@ -32,7 +32,7 @@
     "pg": "^8.23.0",
     "pgpass": "^1.0.6",
     "pi-autoresearch": "^1.8.1",
-    "pi-sandbox": "^0.6.8",
+    "pi-sandbox": "^0.9.0",
     "ponytail": "github:DietrichGebert/ponytail#v4.7.0"
   },
   "peerDependencies": {

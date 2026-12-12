@@ -27,8 +27,8 @@ importers:
         specifier: ^1.8.1
         version: 1.8.1(@earendil-works/pi-ai@0.84.1(@modelcontextprotocol/sdk@1.30.1(zod@4.6.5))(ws@8.21.3)(zod@4.6.5))(@earendil-works/pi-coding-agent@0.84.1(@modelcontextprotocol/sdk@1.30.1(zod@4.6.5))(ws@8.21.3)(zod@4.6.5))(@earendil-works/pi-tui@0.87.1)(@sinclair/typebox@0.34.52)
       pi-sandbox:
-        specifier: ^0.6.8
-        version: 0.6.8(@earendil-works/pi-coding-agent@0.84.1(@modelcontextprotocol/sdk@1.30.1(zod@4.6.5))(ws@8.21.3)(zod@4.6.5))(@earendil-works/pi-tui@0.87.1)
+        specifier: ^0.9.0
+        version: 0.9.0(@earendil-works/pi-coding-agent@0.84.1(@modelcontextprotocol/sdk@1.30.1(zod@4.6.5))(ws@8.21.3)(zod@4.6.5))(@earendil-works/pi-tui@0.87.1)(typebox@1.3.13)
       ponytail:
         specifier: github:DietrichGebert/ponytail#v4.7.0
         version: https://codeload.github.com/DietrichGebert/ponytail/tar.gz/adad50d9b393926b2dd5ed7225dcb1848b9df408
@@ -148,8 +148,8 @@ packages:
     resolution: {integrity: sha512-Nq8OhGWiZIZGV6hLHoyAKLLcJihP/xFeBMGJoUrxTX2psI8dCifzLhZISFb+VWS3wFMRDmCGw5R+dOySCqPLhw==}
     engines: {node: '>=6.9.0'}
 
-  '@carderne/sandbox-runtime@0.0.72':
-    resolution: {integrity: sha512-7GI5hDQ7vUHdkVsHHZ76kbVTzy2Wt0twcQhUDVpGG5mgn5vENpWXImU8kKFf+YifDHn7nSoltCqa1RAqZZbVtw==}
+  '@carderne/sandbox-runtime@0.0.81':
+    resolution: {integrity: sha512-gidW0GnRD57CdZkggxkTYIYs3iPrzqRSR0116LEJq54OyHGIR7RxXO+wHWg9OPrBlivEDVRTn6URQKHX82ZfjQ==}
     engines: {node: '>=20.11.0'}
     hasBin: true
 
@@ -865,11 +865,12 @@ packages:
       '@earendil-works/pi-tui': '*'
       '@sinclair/typebox': '*'
 
-  pi-sandbox@0.6.8:
-    resolution: {integrity: sha512-qvMtgxwdXyacv0atpBfpjMQxrlxCC8JJpLlgzXUGSIUZeCBEq/ZxonbQDKbSm1vuhKmXYxcPcHoMk9bK9ZLdHA==}
+  pi-sandbox@0.9.0:
+    resolution: {integrity: sha512-TSk57auxJwkos3x+BOhcCBrf+W9RSUXumkRd8CufwD2uGTnUrWNGmXRiHCJ9WtsFUimXy5BEgRuDelEOoIWciQ==}
     peerDependencies:
-      '@earendil-works/pi-coding-agent': ^0.80.0
-      '@earendil-works/pi-tui': '*'
+      '@earendil-works/pi-coding-agent': ^1.5.2
+      '@earendil-works/pi-tui': ^1.5.2
+      typebox: '*'
     peerDependenciesMeta:
       '@earendil-works/pi-coding-agent':
         optional: true
@@ -1297,7 +1298,7 @@ snapshots:
 
   '@babel/runtime@7.29.7': {}
 
-  '@carderne/sandbox-runtime@0.0.72':
+  '@carderne/sandbox-runtime@0.0.81':
     dependencies:
       '@pondwader/socks5-server': 1.0.10
       commander: 12.1.0
@@ -2102,10 +2103,11 @@ snapshots:
       '@earendil-works/pi-tui': 0.87.1
       '@sinclair/typebox': 0.34.52
 
-  pi-sandbox@0.6.8(@earendil-works/pi-coding-agent@0.84.1(@modelcontextprotocol/sdk@1.30.1(zod@4.6.5))(ws@8.21.3)(zod@4.6.5))(@earendil-works/pi-tui@0.87.1):
+  pi-sandbox@0.9.0(@earendil-works/pi-coding-agent@0.84.1(@modelcontextprotocol/sdk@1.30.1(zod@4.6.5))(ws@8.21.3)(zod@4.6.5))(@earendil-works/pi-tui@0.87.1)(typebox@1.3.13):
     dependencies:
-      '@carderne/sandbox-runtime': 0.0.72
+      '@carderne/sandbox-runtime': 0.0.81
       '@earendil-works/pi-tui': 0.87.1
+      typebox: 1.3.13
     optionalDependencies:
       '@earendil-works/pi-coding-agent': 0.84.1(@modelcontextprotocol/sdk@1.30.1(zod@4.6.5))(ws@8.21.3)(zod@4.6.5)
 
