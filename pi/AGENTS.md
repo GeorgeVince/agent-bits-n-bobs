@@ -6,10 +6,11 @@
 - If I ask for a PR review, you can assume the tests are passing - there's no need to execute them again.
 
 # Subagent Instructions
-- When running subagents, use Herdr; run `herdr --skill` for its agent instructions, _always_ use `pi` to run subagents, do not use `codex` or `claude` 
+- When running subagents, use Rex; load the `rex` skill (or run `rex skill show`) for its agent instructions, _always_ use `pi` to run subagents, do not use `codex` or `claude` 
+- Start subagents by pi's absolute path (`rex split ... -- "$(command -v pi)" ...`); with the sandbox on, a bare `pi` isn't found in the new pane.
 - Subagents must not spawn further subagents unless explicitly instructed.
 - An agent that spawns subagents owns them: wait for each to settle, collect its output, and verify none are working or blocked before reporting completion.
-- Clean up herdr agents and panes you've created once finished.
+- Clean up Rex tabs and panes you've created once finished.
 
 # GH Comment Instructions
 - Use the gh cli for interacting with Github, e.g. prs, stacked PRs, etc. 
