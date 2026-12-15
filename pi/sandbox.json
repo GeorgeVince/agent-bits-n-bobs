@@ -64,7 +64,9 @@
       "~/.ssh/known_hosts",
       "~/.gnupg",
       "~/Library/Caches",
-      "~/Library/Application Support/rex/agent",
+      "~/Library/Application Support/rex",
+      "~/Library/Application Support/com.superlogical.rex",
+      "~/.agents/skills",
       "~/.nvm",
       "~/Library/pnpm/store"
     ],
@@ -75,6 +77,7 @@
       "/private/tmp",
       "~/.cache",
       "~/.cache/uv",
+      "~/.local/share/uv",
       "~/.npm",
       "~/.docker",
       "~/.pi",
